@@ -1,1 +1,6 @@
 /gamemode creative
+/summon insectoidzombies:grabber
+/gamerule doDaylightCycle false
+/gamerule doMobSpawning false
+/kill @e
+/summon insectoidzombies:grabber
