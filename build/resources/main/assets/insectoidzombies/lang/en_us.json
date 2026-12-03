@@ -4,5 +4,6 @@
 
   "creativetab.insectoidzombies.insectoid_zombies_main": "Insectoid Zombies",
 
-  "entity.insectoidzombies.grabber": "Grabber"
+  "entity.insectoidzombies.grabber": "Grabber",
+  "entity.insectoidzombies.sprinter": "Sprinter"
 }

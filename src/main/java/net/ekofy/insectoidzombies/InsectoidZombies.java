@@ -1,7 +1,7 @@
 package net.ekofy.insectoidzombies;
 
 import net.ekofy.insectoidzombies.entity.ModEntities;
-import net.ekofy.insectoidzombies.entity.client.GrabberRenderer;
+import net.ekofy.insectoidzombies.entity.client.SprinterRenderer;
 import net.ekofy.insectoidzombies.item.ModCreativeModeTabs;
 import net.ekofy.insectoidzombies.item.ModItems;
 import net.minecraft.client.renderer.entity.EntityRenderers;
@@ -72,7 +72,7 @@ public class InsectoidZombies {
     public static class ClientModEvents {
         @SubscribeEvent
         public static void onClientSetup(FMLClientSetupEvent event) {
-            EntityRenderers.register(ModEntities.GRABBER.get(), GrabberRenderer::new);
+            EntityRenderers.register(ModEntities.SPRINTER.get(), SprinterRenderer::new);
         }
     }
 }

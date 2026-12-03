@@ -4,3 +4,22 @@
 /gamerule doMobSpawning false
 /kill @e
 /summon insectoidzombies:grabber
+/summon insectoidzombies:sprinter
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/summon insectoidzombies:sprinter
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/effect give @s minecraft:resistance infinite 200
+/gamemode survival
+/effect give @s minecraft:saturation infinite 100
+/gamemode creative
+/effect clear @s
+/effect give @s minecraft:saturation infinite 100 true
+/effect give @s minecraft:resistance infinite 200 true
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/summon insectoidzombies:sprinter
